@@ -62,6 +62,12 @@ Approved and available through the SSRN eLibrary.
 
 [Read Research Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7744778)
 
+**04 · Environmental Governance and Offshore Petroleum Risk Management in Somalia: Regulatory Readiness, Spill Preparedness, and Sustainable Development**
+
+Approved and available through the SSRN eLibrary.
+
+[Read Research Paper](https://https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7801458)
+
 Explore more of my academic work through my [ORCID Research Profile](https://orcid.org/0009-0008-4290-432X).
 
 ## PROFESSIONAL EXPERTISE
