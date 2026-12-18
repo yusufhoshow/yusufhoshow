@@ -66,7 +66,7 @@ Approved and available through the SSRN eLibrary.
 
 Approved and available through the SSRN eLibrary.
 
-[Read Research Paper](https://https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7801458)
+[Read Research Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7801458)
 
 Explore more of my academic work through my [ORCID Research Profile](https://orcid.org/0009-0008-4290-432X).
 
