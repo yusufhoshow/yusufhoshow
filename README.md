@@ -68,6 +68,12 @@ Approved and available through the SSRN eLibrary.
 
 [Read Research Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7801458)
 
+**05 · Risk-Informed Well Planning for Upstream Petroleum Operations: An Integrated Technical Framework for Subsurface Uncertainty, Well Design, and Drilling Readiness**
+
+Approved and available through the SSRN eLibrary.
+
+[Read Research Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7809300)
+
 Explore more of my academic work through my [ORCID Research Profile](https://orcid.org/0009-0008-4290-432X).
 
 ## PROFESSIONAL EXPERTISE
